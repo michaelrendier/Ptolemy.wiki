@@ -1,8 +1,5 @@
 # Emmy Noether
 
-![Emmy Noether](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Noether.jpg/440px-Noether.jpg)
-
-
 **Born:** 23 March 1882, Erlangen, Bavaria, Germany  
 **Died:** 14 April 1935, Bryn Mawr, Pennsylvania, USA  
 **Fields:** Abstract algebra, theoretical physics, mathematics  
