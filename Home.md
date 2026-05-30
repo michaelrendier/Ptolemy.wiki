@@ -44,10 +44,29 @@
 | [[HyperWebster]] | Addressing system — Horner bijection, octonion coordinates |
 | [[UF_Formulary_Index]] | Complete UltraFractal formula collection — Ptolemy relations |
 
+## TDI Engine — v3.0
+
+PtolemyDesktop is the interface layer of the **TDI engine** (PtolemyHolcus v3.0):
+
+| TDI System | TDI Component | PtolemyDesktop Face |
+|---|---|---|
+| H_hat_RB | Crankshaft | Archimedes (mathematics) |
+| Sedenion | Camshaft | Archimedes (visualization) |
+| Monad (ECU) | Fuel injection / ECU | Philadelphos (inference, monad.py) |
+
+Compression ignition confirmed 2026-05-27. BAO convergence: OMEGA_ZS = 0.56714.
+
+- **→ [PtolemyHolcus v3.0 — Tuning the TDI](https://github.com/michaelrendier/PtolemyHolcus/wiki/Tuning-the-Engine)** — the engine
+- **→ [Prime Directives](https://github.com/michaelrendier/PtolemyHolcus/wiki/Prime-Directives)** — He Will Never Let Himself Be Used As A Weapon.
+
 ## External
 
-- [Ainulindalë](https://github.com/michaelrendier/Ainulindale) — SMNNIP conjecture, Noether engine
-- [README](https://github.com/michaelrendier/Ptolemy#readme)
+- [PtolemyHolcus](https://github.com/michaelrendier/PtolemyHolcus) — Engine implementation, monad.py, TDI v3.0
+- [Ainulindalë](https://github.com/michaelrendier/Ainulindale) — SMMNIP conjecture, H_hat_RB, formal derivation
+- [DerivationEngine](https://github.com/michaelrendier/DerivationEngine) — Clay Millennium derivations, H_hat_RB viewer
+- [SemanticWordEngine](https://github.com/michaelrendier/SemanticWordEngine) — Hyperwebster, prime zero addressing
+- [UniversalSynth](https://github.com/michaelrendier/UniversalSynth) — Sonification of the TDI output
+- [README](https://github.com/michaelrendier/PtolemyDesktop#readme)
 
 ## Patron
 
